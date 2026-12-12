@@ -6,9 +6,13 @@
 
 <br>
 
-I'm a full-stack web developer from Spain 🌸, currently working at [**ReplyNext**](https://replynext.com).
-I like building the tools I use every day and making them look good. On the side, that means my
-[**dotfiles**](https://github.com/quietcoil/dotfiles): a Linux desktop with its own shell, **mi-shell**, written from scratch in QML.
+I'm a full-stack developer from Spain 🌸. At [**ReplyNext**](https://replynext.com) I build product features end to end
+with **React, TypeScript, NestJS and Docker**, on a platform that brings together online presence, customer interactions
+and business signals for multi-location brands. I turn product needs into solutions that are robust and easy to maintain,
+and I use AI tools like Claude Code to move faster while keeping the technical decisions, the review and the quality on me.
+
+Outside work I build the tools I use every day. Right now that's my [**dotfiles**](https://github.com/quietcoil/dotfiles):
+a Linux desktop with its own shell, **mi-shell**, written from scratch in QML.
 
 <br>
 
@@ -26,9 +30,13 @@ I like building the tools I use every day and making them look good. On the side
   <a href="https://github.com/quietcoil/Tower-defense"><img src="assets/card-tower-defense.svg" alt="tower defense" width="49%"></a>
 </p>
 
+### `// EXPERIENCE`
+
+<img src="assets/experience.svg" alt="ReplyNext (Nov 2025 to now), Grupo Oper (May to Nov 2025), Reboot Academy (Dec 2023 to Dec 2024): full-stack developer" width="100%">
+
 ### `// STACK`
 
-<img src="assets/stack.svg" alt="TypeScript, JavaScript, Vue, React, Astro, Tailwind, Node.js, Express, MongoDB, MySQL, Python, QML, Quickshell, Hyprland, Linux, Docker, Git" width="100%">
+<img src="assets/stack.svg" alt="React, TypeScript, Vue, Angular, Tailwind, Astro, NestJS, Node.js, Express, C#/.NET, MongoDB, MySQL, Docker, Git, Jira, Claude Code, Python, Linux, QML" width="100%">
 
 ### `// CONTACT`
 

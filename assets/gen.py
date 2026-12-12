@@ -109,7 +109,7 @@ def banner():
              + f'<circle class="blink" cx="{sx+24}" cy="150" r="5" fill="{OK}"/>'
              + t(sx + 40, 155, "BUILDING mi-shell", 14, TEXT)
              + t(sx + 18, 184, "WORK", 13, DIM) + t(sx + 86, 184, "@ REPLYNEXT", 13, TEXT)
-             + t(sx + 18, 206, "STACK", 13, DIM) + t(sx + 86, 206, "TS · VUE · NODE", 13, "#c8c8c8")
+             + t(sx + 18, 206, "STACK", 13, DIM) + t(sx + 86, 206, "REACT · TS · NESTJS", 13, "#c8c8c8")
              + t(sx + 18, 228, "OS", 13, DIM) + t(sx + 86, 228, "CACHYOS + HYPRLAND", 13, "#c8c8c8")
              + t(sx + 18, 250, "THEME", 13, DIM) + t(sx + 86, 250, "EVA-01 × NOTHING", 13, "#c8c8c8")
              + "</g>")
@@ -153,9 +153,9 @@ def card(num, title, lines, tags, lang, lang_color, W=580, H=226):
 # ── stack ──────────────────────────────────────────────────────
 def stack():
     groups = [
-        ("FRONTEND", ["TypeScript", "JavaScript", "Vue", "React", "Astro", "Tailwind"]),
-        ("BACKEND", ["Node.js", "Express", "MongoDB", "MySQL", "Python"]),
-        ("DESKTOP · TOOLS", ["QML", "Quickshell", "Hyprland", "Linux", "Docker", "Git"]),
+        ("FRONTEND", ["React", "TypeScript", "Vue", "Angular", "Tailwind", "Astro"]),
+        ("BACKEND", ["NestJS", "Node.js", "Express", "C# / .NET", "MongoDB", "MySQL"]),
+        ("TOOLS", ["Docker", "Git", "Jira", "Claude Code", "Python", "Linux", "QML"]),
     ]
     W, H = 1200, 196
     b = [f'<rect width="{W}" height="{H}" fill="{BG}"/>', grid(W, H, 24, "#141414", 1.1),
@@ -173,6 +173,39 @@ def stack():
             x += w + 10
     return svg(W, H, "\n".join(b))
 
+
+# ── experiencia ────────────────────────────────────────────────
+def experience():
+    jobs = [
+        ("NOV 2025 — NOW", "REPLYNEXT", "Full-stack developer", True,
+         ["End-to-end product features with React, TypeScript, NestJS and Docker, from technical design to review.",
+          "Shipped a map-based local SEO tool; worked on competitor analysis, employee ranking and PDF reports."]),
+        ("MAY — NOV 2025", "GRUPO OPER", "Full-stack developer", False,
+         ["Internal tools with C#/.NET and Angular that automate reports and daily workflows across departments."]),
+        ("DEC 2023 — DEC 2024", "REBOOT ACADEMY", "Full-stack developer · bootcamp instructor", False,
+         ["Vue 3, React, Node.js, MongoDB and MySQL on Edukami.ai, WISE-C, Reboot Talent and Lab Tracker.",
+          "Went from teaching assistant to lead instructor in intensive full-stack bootcamps."]),
+    ]
+    W = 1200
+    rows = sum(48 + 22 * len(j[4]) for j in jobs)
+    H = rows + 40
+    b = [f'<rect width="{W}" height="{H}" fill="{BG}"/>', grid(W, H, 24, "#141414", 1.1),
+         f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" fill="none" stroke="{BORDER}"/>']
+    y = 28
+    lx = 236
+    b.append(f'<line x1="{lx}" y1="{y+10}" x2="{lx}" y2="{H-30}" stroke="{BORDER}" stroke-width="2"/>')
+    for when, company, role, now, lines in jobs:
+        b.append(t(28, y + 20, when, 12, DIM))
+        b.append(f'<rect x="{lx-6}" y="{y+9}" width="12" height="12" fill="{ACCENT if now else SURF}" stroke="{ACCENT if now else BORDER}"/>')
+        b.append(t(lx + 28, y + 20, company, 15, TEXT, 700))
+        b.append(t(lx + 28 + len(company) * 9.6 + 14, y + 20, role, 13, DIM))
+        yy = y + 46
+        for ln in lines:
+            b.append(t(lx + 28, yy, ln, 13, "#c8c8c8"))
+            yy += 22
+        y = yy + 4
+    return svg(W, H, "\n".join(b))
+
 # ── pie ────────────────────────────────────────────────────────
 def footer():
     W, H = 1200, 64
@@ -187,6 +220,7 @@ def footer():
 (OUT / "banner.svg").write_text(banner())
 (OUT / "stack.svg").write_text(stack())
 (OUT / "footer.svg").write_text(footer())
+(OUT / "experience.svg").write_text(experience())
 (OUT / "card-dotfiles.svg").write_text(card(1, "dotfiles",
     ["mi-shell: my own desktop shell for Hyprland, in QML.",
      "Launcher, AI chat, lock + login, ASCII wallpapers."],

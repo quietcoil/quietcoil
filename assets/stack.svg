@@ -403,40 +403,44 @@
 <circle cx="1188" cy="180" r="1.1" fill="#141414"/>
 <rect x="0.5" y="0.5" width="1199" height="195" fill="none" stroke="#2a2a2a"/>
 <text x="28" y="49" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#808080" font-weight="400" text-anchor="start" >// FRONTEND</text>
-<rect x="220" y="30" width="110" height="30" fill="#0e0e0e" stroke="#d71921"/>
-<text x="232" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f0f0f0" font-weight="400" text-anchor="start" >TypeScript</text>
-<rect x="340.0" y="30" width="110" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="352.0" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >JavaScript</text>
-<rect x="460.0" y="30" width="50" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="472.0" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Vue</text>
-<rect x="519.8" y="30" width="67" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="531.8" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >React</text>
-<rect x="596.8" y="30" width="67" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="608.8" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Astro</text>
-<rect x="673.8" y="30" width="93" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="685.8" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Tailwind</text>
+<rect x="220" y="30" width="67" height="30" fill="#0e0e0e" stroke="#d71921"/>
+<text x="232" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f0f0f0" font-weight="400" text-anchor="start" >React</text>
+<rect x="297.0" y="30" width="110" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="309.0" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >TypeScript</text>
+<rect x="417.0" y="30" width="50" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="429.0" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Vue</text>
+<rect x="476.8" y="30" width="84" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="488.8" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Angular</text>
+<rect x="571.0" y="30" width="93" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="583.0" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Tailwind</text>
+<rect x="673.8" y="30" width="67" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="685.8" y="50" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Astro</text>
 <text x="28" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#808080" font-weight="400" text-anchor="start" >// BACKEND</text>
-<rect x="220" y="86" width="84" height="30" fill="#0e0e0e" stroke="#d71921"/>
-<text x="232" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f0f0f0" font-weight="400" text-anchor="start" >Node.js</text>
-<rect x="314.2" y="86" width="84" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="326.2" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Express</text>
-<rect x="408.4" y="86" width="84" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="420.4" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >MongoDB</text>
-<rect x="502.59999999999997" y="86" width="67" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="514.5999999999999" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >MySQL</text>
-<rect x="579.5999999999999" y="86" width="76" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="591.5999999999999" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Python</text>
-<text x="28" y="161" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#808080" font-weight="400" text-anchor="start" >// DESKTOP · TOOLS</text>
-<rect x="220" y="142" width="50" height="30" fill="#0e0e0e" stroke="#d71921"/>
-<text x="232" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f0f0f0" font-weight="400" text-anchor="start" >QML</text>
-<rect x="279.8" y="142" width="110" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="291.8" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Quickshell</text>
-<rect x="399.8" y="142" width="93" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="411.8" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Hyprland</text>
-<rect x="502.6" y="142" width="67" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="514.6" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Linux</text>
-<rect x="579.6" y="142" width="76" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="591.6" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Docker</text>
-<rect x="665.2" y="142" width="50" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
-<text x="677.2" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Git</text>
+<rect x="220" y="86" width="76" height="30" fill="#0e0e0e" stroke="#d71921"/>
+<text x="232" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f0f0f0" font-weight="400" text-anchor="start" >NestJS</text>
+<rect x="305.6" y="86" width="84" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="317.6" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Node.js</text>
+<rect x="399.8" y="86" width="84" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="411.8" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Express</text>
+<rect x="494.0" y="86" width="101" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="506.0" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >C# / .NET</text>
+<rect x="605.4" y="86" width="84" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="617.4" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >MongoDB</text>
+<rect x="699.5999999999999" y="86" width="67" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="711.5999999999999" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >MySQL</text>
+<text x="28" y="161" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#808080" font-weight="400" text-anchor="start" >// TOOLS</text>
+<rect x="220" y="142" width="76" height="30" fill="#0e0e0e" stroke="#d71921"/>
+<text x="232" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f0f0f0" font-weight="400" text-anchor="start" >Docker</text>
+<rect x="305.6" y="142" width="50" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="317.6" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Git</text>
+<rect x="365.40000000000003" y="142" width="58" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="377.40000000000003" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Jira</text>
+<rect x="433.80000000000007" y="142" width="119" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="445.80000000000007" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Claude Code</text>
+<rect x="562.4000000000001" y="142" width="76" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="574.4000000000001" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Python</text>
+<rect x="648.0000000000001" y="142" width="67" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="660.0000000000001" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >Linux</text>
+<rect x="725.0000000000001" y="142" width="50" height="30" fill="#0e0e0e" stroke="#2a2a2a"/>
+<text x="737.0000000000001" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8" font-weight="400" text-anchor="start" >QML</text>
 </svg>
