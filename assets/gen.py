@@ -104,13 +104,14 @@ def banner():
     # bloque de estado a la derecha
     sx = W - 300
     b.append(f'<g class="fade" style="animation-delay:2.3s">'
-             f'<rect x="{sx}" y="96" width="268" height="150" fill="{SURF}" stroke="{BORDER}"/>'
+             f'<rect x="{sx}" y="96" width="268" height="168" fill="{SURF}" stroke="{BORDER}"/>'
              + t(sx + 18, 124, "// STATUS", 12, DIM)
              + f'<circle class="blink" cx="{sx+24}" cy="150" r="5" fill="{OK}"/>'
              + t(sx + 40, 155, "BUILDING mi-shell", 14, TEXT)
-             + t(sx + 18, 186, "STACK", 13, DIM) + t(sx + 86, 186, "TS · VUE · NODE", 13, "#c8c8c8")
-             + t(sx + 18, 210, "OS", 13, DIM) + t(sx + 86, 210, "CACHYOS + HYPRLAND", 13, "#c8c8c8")
-             + t(sx + 18, 234, "THEME", 13, DIM) + t(sx + 86, 234, "EVA-01 × NOTHING", 13, "#c8c8c8")
+             + t(sx + 18, 184, "WORK", 13, DIM) + t(sx + 86, 184, "@ REPLYNEXT", 13, TEXT)
+             + t(sx + 18, 206, "STACK", 13, DIM) + t(sx + 86, 206, "TS · VUE · NODE", 13, "#c8c8c8")
+             + t(sx + 18, 228, "OS", 13, DIM) + t(sx + 86, 228, "CACHYOS + HYPRLAND", 13, "#c8c8c8")
+             + t(sx + 18, 250, "THEME", 13, DIM) + t(sx + 86, 250, "EVA-01 × NOTHING", 13, "#c8c8c8")
              + "</g>")
     # línea inferior segmentada con acento
     segs = []
@@ -186,8 +187,8 @@ def footer():
 (OUT / "banner.svg").write_text(banner())
 (OUT / "stack.svg").write_text(stack())
 (OUT / "footer.svg").write_text(footer())
-(OUT / "card-mi-shell.svg").write_text(card(1, "mi-shell",
-    ["My own desktop shell for Hyprland, written in QML.",
+(OUT / "card-dotfiles.svg").write_text(card(1, "dotfiles",
+    ["mi-shell: my own desktop shell for Hyprland, in QML.",
      "Launcher, AI chat, lock + login, ASCII wallpapers."],
     ["qml", "quickshell", "hyprland"], "QML", "#44a51c"))
 (OUT / "card-mansheai.svg").write_text(card(2, "mansheai",
