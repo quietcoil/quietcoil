@@ -225,10 +225,10 @@ def footer():
     ["mi-shell: my own desktop shell for Hyprland, in QML.",
      "Launcher, AI chat, lock + login, ASCII wallpapers."],
     ["qml", "quickshell", "hyprland"], "QML", "#44a51c"))
-(OUT / "card-mansheai.svg").write_text(card(2, "mansheai",
-    ["GitHub Action that reviews your commits with AI",
-     "and leaves the feedback as a commit comment."],
-    ["github-actions", "ai", "codestral"], "JavaScript", "#f1e05a"))
+(OUT / "card-glyphcast.svg").write_text(card(2, "glyphcast",
+    ["Wayland wallpaper that turns into colored ASCII",
+     "art and prints itself like a 3D printer."],
+    ["wayland", "ascii-art", "image-processing"], "Rust", "#dea584"))
 (OUT / "card-booktify.svg").write_text(card(3, "booktify",
     ["Book catalog with a personal reading log (WIP).",
      "Vue 3 + Express / MongoDB API, JWT auth, admin roles."],

@@ -12,7 +12,8 @@ and business signals for multi-location brands. I turn product needs into soluti
 and I use AI tools like Claude Code to move faster while keeping the technical decisions, the review and the quality on me.
 
 Outside work I build the tools I use every day. Right now that's my [**dotfiles**](https://github.com/quietcoil/dotfiles):
-a Linux desktop with its own shell, **mi-shell**, written from scratch in QML.
+a Linux desktop with its own shell, **mi-shell**, written from scratch in QML, and
+[**glyphcast**](https://github.com/quietcoil/glyphcast), the Rust program that draws its wallpaper as ASCII art.
 
 <br>
 
@@ -21,11 +22,11 @@ a Linux desktop with its own shell, **mi-shell**, written from scratch in QML.
 <a href="https://github.com/quietcoil/dotfiles">
   <img src="https://raw.githubusercontent.com/quietcoil/dotfiles/main/docs/ascii.gif" alt="mi-shell: the wallpaper printing itself as ASCII art" width="100%">
 </a>
-<p align="center"><sub><b>dotfiles</b> · <code>Super+W</code> in mi-shell: the wallpaper prints itself as ASCII art, line by line</sub></p>
+<p align="center"><sub><b>dotfiles</b> + <b>glyphcast</b> · <code>Super+W</code> in mi-shell: the wallpaper prints itself as ASCII art, line by line</sub></p>
 
 <p align="center">
   <a href="https://github.com/quietcoil/dotfiles"><img src="assets/card-dotfiles.svg" alt="dotfiles: mi-shell" width="49%"></a>
-  <a href="https://github.com/quietcoil/mansheai-action"><img src="assets/card-mansheai.svg" alt="mansheai-action" width="49%"></a>
+  <a href="https://github.com/quietcoil/glyphcast"><img src="assets/card-glyphcast.svg" alt="glyphcast: ASCII wallpaper printer in Rust" width="49%"></a>
   <a href="https://github.com/quietcoil/booktify"><img src="assets/card-booktify.svg" alt="booktify" width="49%"></a>
   <a href="https://github.com/quietcoil/Tower-defense"><img src="assets/card-tower-defense.svg" alt="tower defense" width="49%"></a>
 </p>
